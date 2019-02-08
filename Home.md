@@ -12,6 +12,7 @@ In order to now implement the engine into your server scripts you should put thi
 
 ```lua
 eng = require(game.ServerScriptService.DirusEngine.Main)
+```
 
 ## Wiki
 [Main Page](https://github.com/StormDirus/DirusEngine/wiki/Main)
