@@ -5,7 +5,7 @@ This the main page that holds the top level of information in the wiki.
 
 ## Modules:
 * [ValueLib](https://github.com/StormDirus/DirusEngine/wiki/ValueLib)
-* InstanceLib
+* [InstanceLib](https://github.com/StormDirus/DirusEngine/wiki/InstanceLib)
 * PlayerLib
 * CharacterLib
 * SandboxLib
