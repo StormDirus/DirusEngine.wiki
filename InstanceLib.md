@@ -33,8 +33,8 @@ Functions related with sorting and/or finding a instance.
 
 # Creation Functions
 Functions related with creating something.
-* ### InstanceLib.Create(objclass,parent,param1,param2)
-  Creates a new instance with [objclass] and [parent], then it edits values defined by the [param1] table to the value of same placing in the [param2] table.
+* ### InstanceLib.Create(objclass,parent,param)
+  Creates a new instance with [objclass] and [parent], then it edits values defined by the [param] dictionary. If [param].CanCollide = true then returned obj.CanCollide = true, and so on.
 * ### InstanceLib:MakeRegion3FromObj(obj)
   Returns a region3 made from the cframe and size of the obj.
 * ### InstanceLib:MakeRegion3(cframe,size)
